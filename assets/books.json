@@ -1,60 +1,5 @@
 [
   {
-    "id": "HILD.0167578",
-    "accountName": "❤️ Maren",
-    "name": "Mama Muh feiert Weihnachten",
-    "renewed": 0,
-    "dueDate": "2026-12-12",
-    "by": "Wieslander, Jujja",
-    "type": "Kinder-/Jugendbuch",
-    "isRenewable": true,
-    "hasReservation": false
-  },
-  {
-    "id": "HILD.0359308",
-    "accountName": "❤️ Maren",
-    "name": "Knurps, der Weihnachtswichtel",
-    "renewed": 0,
-    "dueDate": "2026-12-12",
-    "by": "Jakobs, Günther",
-    "type": "Kinder-/Jugendbuch",
-    "isRenewable": true,
-    "hasReservation": false
-  },
-  {
-    "id": "HILD.0412091",
-    "accountName": "❤️ Maren",
-    "name": "Hase Hibiskus und das Weihnachtstier",
-    "renewed": 0,
-    "dueDate": "2026-12-12",
-    "by": "König, Andreas",
-    "type": "Kinder-/Jugendbuch",
-    "isRenewable": true,
-    "hasReservation": false
-  },
-  {
-    "id": "HILD.0411749",
-    "accountName": "❤️ Maren",
-    "name": "Mulles Zaubersteinchen",
-    "renewed": 0,
-    "dueDate": "2026-12-12",
-    "by": "Herzog, Annette",
-    "type": "CD Kinder",
-    "isRenewable": true,
-    "hasReservation": false
-  },
-  {
-    "id": "HILD.0406739",
-    "accountName": "❤️ Maren",
-    "name": "Der kleine Elefant, der so gerne einschlafen möchte : Die neue Einschlafhilfe für Kinder",
-    "renewed": 0,
-    "dueDate": "2026-12-12",
-    "by": "",
-    "type": "CD Kinder",
-    "isRenewable": true,
-    "hasReservation": false
-  },
-  {
     "id": "HILD.0418641",
     "accountName": "❤️ Maren",
     "name": "Wichtel-Weihnachtsspaß für Einsteiger : Bastelprojekte & Ideen rund um die Wichteltür",
@@ -66,23 +11,12 @@
     "hasReservation": false
   },
   {
-    "id": "HILD.0344394",
+    "id": "HILD.0372785",
     "accountName": "❤️ Maren",
-    "name": "Der Weihnachtswichtel-Streich",
+    "name": "Nick und der Sommer mit Oma",
     "renewed": 0,
-    "dueDate": "2026-12-12",
-    "by": "Fritz, Martha",
-    "type": "Kinder-/Jugendbuch",
-    "isRenewable": true,
-    "hasReservation": false
-  },
-  {
-    "id": "HILD.0358391",
-    "accountName": "❤️ Maren",
-    "name": "Mein kleines Winterwichtel-Wimmelbuch",
-    "renewed": 0,
-    "dueDate": "2026-12-12",
-    "by": "Kaden, Outi",
+    "dueDate": "2026-12-16",
+    "by": "Davies, Benji",
     "type": "Kinder-/Jugendbuch",
     "isRenewable": true,
     "hasReservation": false
@@ -99,67 +33,23 @@
     "hasReservation": false
   },
   {
-    "id": "HILD.0419670",
+    "id": "HILD.0389933",
     "accountName": "❤️ Maren",
-    "name": "Dein geniales Gehirn",
+    "name": "Lehrer mit Biss",
     "renewed": 0,
     "dueDate": "2026-12-16",
-    "by": "Bunting, Philip",
+    "by": "Rose, Barbara",
     "type": "Kinder-/Jugendbuch",
     "isRenewable": true,
     "hasReservation": false
   },
   {
-    "id": "HILD.0372785",
+    "id": "HILD.0277656",
     "accountName": "❤️ Maren",
-    "name": "Nick und der Sommer mit Oma",
-    "renewed": 0,
-    "dueDate": "2026-12-16",
-    "by": "Davies, Benji",
-    "type": "Kinder-/Jugendbuch",
-    "isRenewable": true,
-    "hasReservation": false
-  },
-  {
-    "id": "HILD.0417368",
-    "accountName": "❤️ Maren",
-    "name": "Auf den Inseln",
-    "renewed": 0,
-    "dueDate": "2026-12-16",
-    "by": "Gorelik, Katerina",
-    "type": "Kinder-/Jugendbuch",
-    "isRenewable": true,
-    "hasReservation": false
-  },
-  {
-    "id": "HILD.0281674",
-    "accountName": "❤️ Maren",
-    "name": "Voller Löcher!",
+    "name": "Licht aus!",
     "renewed": 0,
     "dueDate": "2026-12-16",
     "by": "Auer, Margit",
-    "type": "Kinder-/Jugendbuch",
-    "isRenewable": true,
-    "hasReservation": false
-  },
-  {
-    "id": "HILD.0305753",
-    "accountName": "❤️ Maren",
-    "name": "Der Ernst des Lebens : eine Geschichte",
-    "renewed": 0,
-    "dueDate": "2026-12-16",
-    "by": "Jörg, Sabine",
-    "type": "Kinder-/Jugendbuch",
-    "isRenewable": true,
-    "hasReservation": false
-  },
-  {
-    "id": "HILD.0385167",
-    "accountName": "❤️ Maren",
-    "name": "Die Bestimmer",
-    "renewed": 0,
-    "dueDate": "2026-12-16",
-    "by": "Adbåge, Lisen",
     "type": "Kinder-/Jugendbuch",
     "isRenewable": true,
     "hasReservation": false
@@ -176,23 +66,23 @@
     "hasReservation": false
   },
   {
-    "id": "HILD.0277656",
+    "id": "HILD.0385167",
     "accountName": "❤️ Maren",
-    "name": "Licht aus!",
+    "name": "Die Bestimmer",
     "renewed": 0,
     "dueDate": "2026-12-16",
-    "by": "Auer, Margit",
+    "by": "Adbåge, Lisen",
     "type": "Kinder-/Jugendbuch",
     "isRenewable": true,
     "hasReservation": false
   },
   {
-    "id": "HILD.0389933",
+    "id": "HILD.0399676",
     "accountName": "❤️ Maren",
-    "name": "Lehrer mit Biss",
+    "name": "Hanni hat Tomaten in den Ohren",
     "renewed": 0,
     "dueDate": "2026-12-16",
-    "by": "Rose, Barbara",
+    "by": "Merchant, Judith",
     "type": "Kinder-/Jugendbuch",
     "isRenewable": true,
     "hasReservation": false
@@ -209,14 +99,58 @@
     "hasReservation": false
   },
   {
-    "id": "HILD.0399676",
+    "id": "HILD.0417368",
     "accountName": "❤️ Maren",
-    "name": "Hanni hat Tomaten in den Ohren",
+    "name": "Auf den Inseln",
     "renewed": 0,
     "dueDate": "2026-12-16",
-    "by": "Merchant, Judith",
+    "by": "Gorelik, Katerina",
     "type": "Kinder-/Jugendbuch",
     "isRenewable": true,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0419670",
+    "accountName": "❤️ Maren",
+    "name": "Dein geniales Gehirn",
+    "renewed": 0,
+    "dueDate": "2026-12-16",
+    "by": "Bunting, Philip",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": true,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0305753",
+    "accountName": "❤️ Maren",
+    "name": "Der Ernst des Lebens : eine Geschichte",
+    "renewed": 0,
+    "dueDate": "2026-12-16",
+    "by": "Jörg, Sabine",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": true,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0281674",
+    "accountName": "❤️ Maren",
+    "name": "Voller Löcher!",
+    "renewed": 0,
+    "dueDate": "2026-12-16",
+    "by": "Auer, Margit",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": true,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0379364",
+    "accountName": "❤️ Maren",
+    "name": "Coinx",
+    "renewed": 2,
+    "dueDate": "2026-12-17",
+    "by": "",
+    "type": "Spiel",
+    "isRenewable": false,
     "hasReservation": false
   },
   {
@@ -242,17 +176,6 @@
     "hasReservation": false
   },
   {
-    "id": "HILD.0379364",
-    "accountName": "❤️ Maren",
-    "name": "Coinx",
-    "renewed": 2,
-    "dueDate": "2026-12-17",
-    "by": "",
-    "type": "Spiel",
-    "isRenewable": false,
-    "hasReservation": false
-  },
-  {
     "id": "HILD.0374091",
     "accountName": "❤️ Maren",
     "name": "Laser Maze Junior",
@@ -264,12 +187,45 @@
     "hasReservation": false
   },
   {
+    "id": "HILD.0413244",
+    "accountName": "❤️ Maren",
+    "name": "Die Planeten : entdecke unser faszinierendes Sonnensystem",
+    "renewed": 1,
+    "dueDate": "2027-01-12",
+    "by": "Allan, Sophie",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": false,
+    "hasReservation": false
+  },
+  {
     "id": "HILD.0407520",
     "accountName": "❤️ Maren",
     "name": "Unsere Welt in 1000 Bildern : Fakten, Fotos, Wissen",
     "renewed": 1,
     "dueDate": "2027-01-12",
     "by": "Bryan, Kim",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": false,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0418201",
+    "accountName": "❤️ Maren",
+    "name": "Mein erstes Bild-Wörterbuch Deutsch-Englisch",
+    "renewed": 1,
+    "dueDate": "2027-01-12",
+    "by": "Harvey, Franziska",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": false,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0389108",
+    "accountName": "❤️ Maren",
+    "name": "Lifehacks : 50 clevere Ideen für deine LEGO® Steine",
+    "renewed": 1,
+    "dueDate": "2027-01-12",
+    "by": "March, Julia",
     "type": "Kinder-/Jugendbuch",
     "isRenewable": false,
     "hasReservation": false
@@ -297,28 +253,6 @@
     "hasReservation": false
   },
   {
-    "id": "HILD.0413244",
-    "accountName": "❤️ Maren",
-    "name": "Die Planeten : entdecke unser faszinierendes Sonnensystem",
-    "renewed": 1,
-    "dueDate": "2027-01-12",
-    "by": "Allan, Sophie",
-    "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
-    "hasReservation": false
-  },
-  {
-    "id": "HILD.0418201",
-    "accountName": "❤️ Maren",
-    "name": "Mein erstes Bild-Wörterbuch Deutsch-Englisch",
-    "renewed": 1,
-    "dueDate": "2027-01-12",
-    "by": "Harvey, Franziska",
-    "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
-    "hasReservation": false
-  },
-  {
     "id": "HILD.0367397",
     "accountName": "❤️ Maren",
     "name": "Erstes Englisch",
@@ -330,12 +264,78 @@
     "hasReservation": false
   },
   {
-    "id": "HILD.0389108",
+    "id": "HILD.0406739",
     "accountName": "❤️ Maren",
-    "name": "Lifehacks : 50 clevere Ideen für deine LEGO® Steine",
+    "name": "Der kleine Elefant, der so gerne einschlafen möchte : Die neue Einschlafhilfe für Kinder",
     "renewed": 1,
-    "dueDate": "2027-01-12",
-    "by": "March, Julia",
+    "dueDate": "2027-01-20",
+    "by": "",
+    "type": "CD Kinder",
+    "isRenewable": false,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0411749",
+    "accountName": "❤️ Maren",
+    "name": "Mulles Zaubersteinchen",
+    "renewed": 1,
+    "dueDate": "2027-01-20",
+    "by": "Herzog, Annette",
+    "type": "CD Kinder",
+    "isRenewable": false,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0412091",
+    "accountName": "❤️ Maren",
+    "name": "Hase Hibiskus und das Weihnachtstier",
+    "renewed": 1,
+    "dueDate": "2027-01-20",
+    "by": "König, Andreas",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": false,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0359308",
+    "accountName": "❤️ Maren",
+    "name": "Knurps, der Weihnachtswichtel",
+    "renewed": 1,
+    "dueDate": "2027-01-20",
+    "by": "Jakobs, Günther",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": false,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0358391",
+    "accountName": "❤️ Maren",
+    "name": "Mein kleines Winterwichtel-Wimmelbuch",
+    "renewed": 1,
+    "dueDate": "2027-01-20",
+    "by": "Kaden, Outi",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": false,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0344394",
+    "accountName": "❤️ Maren",
+    "name": "Der Weihnachtswichtel-Streich",
+    "renewed": 1,
+    "dueDate": "2027-01-20",
+    "by": "Fritz, Martha",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": false,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0167578",
+    "accountName": "❤️ Maren",
+    "name": "Mama Muh feiert Weihnachten",
+    "renewed": 1,
+    "dueDate": "2027-01-20",
+    "by": "Wieslander, Jujja",
     "type": "Kinder-/Jugendbuch",
     "isRenewable": false,
     "hasReservation": false
