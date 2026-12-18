@@ -84,7 +84,7 @@
     "dueDate": "2027-01-14",
     "by": "Wichmann, Kai",
     "type": "Comics / Mangas",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -95,7 +95,7 @@
     "dueDate": "2027-01-14",
     "by": "Langnickel, Bianka",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -106,7 +106,7 @@
     "dueDate": "2027-01-14",
     "by": "Thun, Max von",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -117,7 +117,7 @@
     "dueDate": "2027-01-14",
     "by": "Isogawa, Yoshihito",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -128,7 +128,7 @@
     "dueDate": "2027-01-14",
     "by": "Baruzzi, Agnese",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -139,7 +139,7 @@
     "dueDate": "2027-01-14",
     "by": "Steffensmeier, Alexander",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -150,7 +150,7 @@
     "dueDate": "2027-01-14",
     "by": "Tourlonias, Joëlle",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -161,7 +161,7 @@
     "dueDate": "2027-01-14",
     "by": "Engler, Michael",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -172,7 +172,7 @@
     "dueDate": "2027-01-14",
     "by": "Cuxart, Bernadette",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -183,7 +183,7 @@
     "dueDate": "2027-01-14",
     "by": "Arabatzis, Sarah",
     "type": "Sachbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -194,7 +194,7 @@
     "dueDate": "2027-01-14",
     "by": "Zedelius, Miriam",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -205,7 +205,7 @@
     "dueDate": "2027-01-14",
     "by": "",
     "type": "Spiel",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -216,7 +216,7 @@
     "dueDate": "2027-01-14",
     "by": "Fix, Patrick",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -227,7 +227,7 @@
     "dueDate": "2027-01-14",
     "by": "Fox, Elke",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -238,7 +238,7 @@
     "dueDate": "2027-01-14",
     "by": "Steffensmeier, Alexander",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -249,7 +249,7 @@
     "dueDate": "2027-01-14",
     "by": "McKee, David",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -612,7 +612,7 @@
     "dueDate": "2027-01-14",
     "by": "Hauck, Eva",
     "type": "Sachbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -623,7 +623,7 @@
     "dueDate": "2027-01-14",
     "by": "",
     "type": "Serviceartikel",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -634,7 +634,7 @@
     "dueDate": "2027-01-14",
     "by": "Bey, Dirk",
     "type": "Sachbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -645,7 +645,7 @@
     "dueDate": "2027-01-14",
     "by": "",
     "type": "Serviceartikel",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -656,7 +656,7 @@
     "dueDate": "2027-01-14",
     "by": "Langwe, Monica",
     "type": "Sachbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -667,7 +667,7 @@
     "dueDate": "2027-01-14",
     "by": "Paffenholz, Petra",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -678,7 +678,7 @@
     "dueDate": "2027-01-14",
     "by": "",
     "type": "Serviceartikel",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
