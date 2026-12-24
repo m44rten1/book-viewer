@@ -260,7 +260,7 @@
     "dueDate": "2027-01-20",
     "by": "Wieslander, Jujja",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -271,7 +271,7 @@
     "dueDate": "2027-01-20",
     "by": "Herzog, Annette",
     "type": "CD Kinder",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -282,7 +282,7 @@
     "dueDate": "2027-01-20",
     "by": "Fritz, Martha",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -293,7 +293,7 @@
     "dueDate": "2027-01-20",
     "by": "Kaden, Outi",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -304,7 +304,7 @@
     "dueDate": "2027-01-20",
     "by": "König, Andreas",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -315,7 +315,7 @@
     "dueDate": "2027-01-20",
     "by": "Jakobs, Günther",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -326,7 +326,7 @@
     "dueDate": "2027-01-20",
     "by": "",
     "type": "CD Kinder",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -913,23 +913,67 @@
     "hasReservation": false
   },
   {
+    "id": "HILD.0410711",
+    "accountName": "👦 Arne",
+    "name": "Entdecke die Erde : fantastische Bauideen und spannendes Wissen über unseren Planeten",
+    "renewed": 0,
+    "dueDate": "2027-01-20",
+    "by": "Swanson, Jennifer",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": true,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0389167",
+    "accountName": "👦 Arne",
+    "name": "Eigene LEGO-Modelle programmieren : mit Bauanleitungen für neue Modelle. Für Powered Up, BOOST und Control+",
+    "renewed": 0,
+    "dueDate": "2027-01-20",
+    "by": "Ruge, Christoph",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": true,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0390676",
+    "accountName": "👦 Arne",
+    "name": "Das LEGO®-Boost-Ideenbuch",
+    "renewed": 0,
+    "dueDate": "2027-01-20",
+    "by": "Isogawa, Yoshihito",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": true,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0382926",
+    "accountName": "👦 Arne",
+    "name": "Julian ist eine Meerjungfrau",
+    "renewed": 0,
+    "dueDate": "2027-01-20",
+    "by": "Love, Jessica",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": true,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0383892",
+    "accountName": "👦 Arne",
+    "name": "Die LEGO-Boost-Werkstatt : eigene Roboter erfinden und programmieren",
+    "renewed": 0,
+    "dueDate": "2027-01-20",
+    "by": "Benedettelli, Daniele",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": true,
+    "hasReservation": false
+  },
+  {
     "id": "HILD.0217367",
     "accountName": "👦 Arne",
     "name": "Bobo geht einkaufen",
     "renewed": 2,
     "dueDate": "2027-01-22",
     "by": "Osterwalder, Markus",
-    "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
-    "hasReservation": false
-  },
-  {
-    "id": "HILD.0384473",
-    "accountName": "👦 Arne",
-    "name": "Hokuspokus Hamsterqualle : dieses Klipp-Klapp-Buch verzaubert alle",
-    "renewed": 2,
-    "dueDate": "2027-01-22",
-    "by": "Weller-Essers, Andrea",
     "type": "Kinder-/Jugendbuch",
     "isRenewable": false,
     "hasReservation": false
@@ -1045,6 +1089,17 @@
     "hasReservation": false
   },
   {
+    "id": "HILD.0384473",
+    "accountName": "👦 Arne",
+    "name": "Hokuspokus Hamsterqualle : dieses Klipp-Klapp-Buch verzaubert alle",
+    "renewed": 2,
+    "dueDate": "2027-01-22",
+    "by": "Weller-Essers, Andrea",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": false,
+    "hasReservation": false
+  },
+  {
     "id": "HILD.0386283",
     "accountName": "👦 Arne",
     "name": "Faultierrennen!",
@@ -1056,23 +1111,23 @@
     "hasReservation": false
   },
   {
-    "id": "HILD.0382489",
-    "accountName": "👦 Arne",
-    "name": "Ich hab (fast) keine Angst im Dunkeln!",
-    "renewed": 2,
-    "dueDate": "2027-01-22",
-    "by": "Milbourne, Anna",
-    "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
-    "hasReservation": false
-  },
-  {
     "id": "HILD.0260344",
     "accountName": "👦 Arne",
     "name": "Nur Mut, du bist stark",
     "renewed": 2,
     "dueDate": "2027-01-22",
     "by": "",
+    "type": "Kinder-/Jugendbuch",
+    "isRenewable": false,
+    "hasReservation": false
+  },
+  {
+    "id": "HILD.0382489",
+    "accountName": "👦 Arne",
+    "name": "Ich hab (fast) keine Angst im Dunkeln!",
+    "renewed": 2,
+    "dueDate": "2027-01-22",
+    "by": "Milbourne, Anna",
     "type": "Kinder-/Jugendbuch",
     "isRenewable": false,
     "hasReservation": false
