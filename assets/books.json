@@ -337,7 +337,7 @@
     "dueDate": "2027-01-22",
     "by": "Arreola, Ixtzel",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -348,7 +348,7 @@
     "dueDate": "2027-01-22",
     "by": "Hassel, Anne",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -359,7 +359,7 @@
     "dueDate": "2027-01-22",
     "by": "Gleichmann, Antje",
     "type": "Spiel",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -370,7 +370,7 @@
     "dueDate": "2027-01-22",
     "by": "Davies, Benji",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -381,7 +381,7 @@
     "dueDate": "2027-01-22",
     "by": "Merchant, Judith",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -392,7 +392,7 @@
     "dueDate": "2027-01-22",
     "by": "Adbåge, Lisen",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -403,7 +403,7 @@
     "dueDate": "2027-01-22",
     "by": "Gorelik, Katerina",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -414,7 +414,7 @@
     "dueDate": "2027-01-22",
     "by": "Jörg, Sabine",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -425,7 +425,7 @@
     "dueDate": "2027-01-22",
     "by": "Auer, Margit",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -436,7 +436,7 @@
     "dueDate": "2027-01-22",
     "by": "Bunting, Philip",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -447,7 +447,7 @@
     "dueDate": "2027-01-22",
     "by": "Auer, Margit",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -458,7 +458,7 @@
     "dueDate": "2027-01-22",
     "by": "Rose, Barbara",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -1008,7 +1008,7 @@
     "dueDate": "2027-01-22",
     "by": "Hänsch, Lisa",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -1151,7 +1151,7 @@
     "dueDate": "2027-01-22",
     "by": "Göhlich, Susanne",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -1261,7 +1261,7 @@
     "dueDate": "2027-01-22",
     "by": "Grigo, Pe",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   }
 ]
