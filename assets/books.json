@@ -689,7 +689,7 @@
     "dueDate": "2027-01-26",
     "by": "Göhlich, Susanne",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -700,7 +700,7 @@
     "dueDate": "2027-01-26",
     "by": "",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -711,7 +711,7 @@
     "dueDate": "2027-01-26",
     "by": "Walde, Lena",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -722,7 +722,7 @@
     "dueDate": "2027-01-26",
     "by": "Walde, Lena",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -733,7 +733,7 @@
     "dueDate": "2027-01-26",
     "by": "",
     "type": "Spiel",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -744,7 +744,7 @@
     "dueDate": "2027-01-26",
     "by": "Prinz, Johanna",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -755,7 +755,7 @@
     "dueDate": "2027-01-26",
     "by": "Schwarz, Regina",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -766,7 +766,7 @@
     "dueDate": "2027-01-26",
     "by": "Ashman, Linda",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -777,7 +777,7 @@
     "dueDate": "2027-01-26",
     "by": "Opheys, Caroline",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -788,7 +788,7 @@
     "dueDate": "2027-01-26",
     "by": "Gernhäuser, Susanne",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -799,7 +799,7 @@
     "dueDate": "2027-01-26",
     "by": "Prinz, Johanna",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -810,7 +810,7 @@
     "dueDate": "2027-01-26",
     "by": "Grimm, Sandra",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -821,7 +821,7 @@
     "dueDate": "2027-01-26",
     "by": "Baruzzi, Agnese",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -832,7 +832,7 @@
     "dueDate": "2027-01-26",
     "by": "Bonilla, Rocio",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -843,7 +843,7 @@
     "dueDate": "2027-01-26",
     "by": "Gertenbach, Pina",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -854,7 +854,7 @@
     "dueDate": "2027-01-26",
     "by": "",
     "type": "Spiel",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -865,7 +865,7 @@
     "dueDate": "2027-01-26",
     "by": "Orso, Kathrin Lena",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -876,7 +876,7 @@
     "dueDate": "2027-01-26",
     "by": "Neudert, Cee",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -887,7 +887,7 @@
     "dueDate": "2027-01-26",
     "by": "Wetzel, Jutta",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -898,7 +898,7 @@
     "dueDate": "2027-01-26",
     "by": "Neudert, Cee",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
@@ -909,7 +909,7 @@
     "dueDate": "2027-01-26",
     "by": "Kleinhout, Bas",
     "type": "Kinder-/Jugendbuch",
-    "isRenewable": false,
+    "isRenewable": true,
     "hasReservation": false
   },
   {
